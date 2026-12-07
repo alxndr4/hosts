@@ -1,5 +1,5 @@
 #!/bin/bash
-
+echo "Script editat de Hirceanu Patricia"
 # verifica_ip nume ip server_dns
 verifica_ip() {
     local name="$1"
